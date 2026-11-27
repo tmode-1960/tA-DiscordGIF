@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained standalone.**
+> This application has been merged into **[tA-Studio-Cockpit](https://github.com/tmode-1960/TA-StudioCockpit)**, where development continues. Please use the new repository for the latest releases, updates, and issues.
+
 [🇬🇧 English](README.md) | [🇩🇪 Deutsch](README.de.md)
 
 # tA-DiscordGIF (v2.5)
